@@ -1,3 +1,4 @@
+
 Impact of Software on Economic, Societal, and Environmental Safety
 
 Author: Bethlehem Eshetu Bishaw (ETS0330/18)
@@ -20,4 +21,3 @@ Use code with caution.
 2. Sync local repository with the latest remote changes before pushing:bash
 git pull origin main --no-edit
 git push origin main
-Use code with caution.
