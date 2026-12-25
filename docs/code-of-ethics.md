@@ -15,15 +15,4 @@ Software engineers make decisions that can affect people, organizations, and the
 
 Imagine a team finds that a login feature sometimes exposes another user’s private information. An ethical engineer should record the issue, tell the responsible team promptly, help assess the risk, and support a safe fix before release. The engineer should not conceal the problem just to meet a deadline. If the team cannot resolve the concern internally, the engineer should follow the organization’s escalation process while protecting confidential information.
 
-## Git practice commands
 
-Use a branch for this page and inspect your changes before sharing them:
-
-```bash
-git switch -c feature/code-of-ethics
-git diff -- docs/code-of-ethics.md
-```
-
-## Personal reflection
-
-One ethical responsibility I will keep in mind as a software engineer is: **[write your own reflection here]**.
