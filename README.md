@@ -1,11 +1,12 @@
-# Team Git Handbook - Version B
+
+
 
 # Git Lab: Team Git Handbook
 
 **Course:** Introduction to Software Engineering and Computing  
 **Team Name:** Git Masters  
 **Project:** Software Engineering Professional Practice  
-**Version:** 1.0 — Updated by Bethlehem Eshetu (Maintainer)
+**Version:** 1.0 ï¿½ Updated by Bethlehem Eshetu (Maintainer) 
 
 ---
 
