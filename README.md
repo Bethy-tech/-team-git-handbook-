@@ -82,3 +82,5 @@ team-git-handbook/
     ├── remote-workflow.md
     └── pull-requests.md
 ```
+
+Team Members: Bethlehem Eshetu (Maintainer)
