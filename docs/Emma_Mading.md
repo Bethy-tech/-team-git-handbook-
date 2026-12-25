@@ -44,3 +44,7 @@ For example, a team using an MIT licensed library should retain the required cop
 
 `git add docs/Emma_Mading.md` stages this page.  
 `git diff --cached` shows the staged changes before a commit.
+
+## Conclusion
+
+Software certification helps demonstrate that individuals, products, and processes meet defined requirements. Licensing establishes the conditions for using and distributing software and, where applicable, practising a regulated profession. Understanding both helps software engineers make informed choices, respect obligations, and maintain professional standards.
