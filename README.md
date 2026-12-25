@@ -5,7 +5,7 @@
 **Course:** Introduction to Software Engineering and Computing  
 **Team Name:** Git Masters  
 **Project:** Software Engineering Professional Practice  
-**Version:** 1.0 â€” Updated by Edlawit Eyob (Member 3)
+**Version:** 1.0 — Updated by Bethlehem Eshetu (Maintainer)
 
 ---
 
