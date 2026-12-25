@@ -1,4 +1,4 @@
-# team-git-handbook
+# Team Git Handbook - Version A
 
 # Git Lab: Team Git Handbook
 
