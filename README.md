@@ -1,10 +1,11 @@
 # team-git-handbook
+
 # Git Lab: Team Git Handbook
 
 **Course:** Introduction to Software Engineering and Computing  
 **Team Name:** Git Masters  
 **Project:** Software Engineering Professional Practice  
-**Version:** 1.0
+**Version:** 1.0 — Updated by Edlawit Eyob (Member 3)
 
 ---
 
@@ -18,29 +19,30 @@ This project also demonstrates practical Git and GitHub collaboration, including
 
 ## Team Members & Responsibilities
 
-| No. | Name | Student ID | Role |
-|:---:|---|---|---|
-| 1 | Amir Behru Mehamed | ETS0168/18 | Content Contributor |
-| 2 | Bethlehem Eshetu Bishaw | ETS0330/18 | Repository Maintainer & Content Contributor |
-| 3 | Edlawit Eyob Mersha | ETS0437/18 | Content Contributor |
-| 4 | Emma Mading Moses Achiek | ETS1849/18 | Content Contributor |
-| 5 | Garang Bul Kuer Bul | ETS1850/18 | Content Contributor |
+| No. | Name                     | Student ID | Role                                        |
+| :-: | ------------------------ | ---------- | ------------------------------------------- |
+|  1  | Amir Behru Mehamed       | ETS0168/18 | Content Contributor                         |
+|  2  | Bethlehem Eshetu Bishaw  | ETS0330/18 | Repository Maintainer & Content Contributor |
+|  3  | Edlawit Eyob Mersha      | ETS0437/18 | Content Contributor                         |
+|  4  | Emma Mading Moses Achiek | ETS1849/18 | Content Contributor                         |
+|  5  | Garang Bul Kuer Bul      | ETS1850/18 | Content Contributor                         |
 
 ## Content Contributions
 
-| Team Member | Assigned Topic |
-|---|---|
-| Amir Behru Mehamed | Evolution of Software Engineering |
-| Bethlehem Eshetu Bishaw | Impact of Software on Economic, Societal and Environmental Safety |
-| Edlawit Eyob Mersha | Software Professionalism and Accreditation |
-| Emma Mading Moses Achiek | Software Certification and Licensing |
-| Garang Bul Kuer Bul | Code of Ethics and Professional Conduct in Software Engineering |
+| Team Member              | Assigned Topic                                                    |
+| ------------------------ | ----------------------------------------------------------------- |
+| Amir Behru Mehamed       | Evolution of Software Engineering                                 |
+| Bethlehem Eshetu Bishaw  | Impact of Software on Economic, Societal and Environmental Safety |
+| Edlawit Eyob Mersha      | Software Professionalism and Accreditation                        |
+| Emma Mading Moses Achiek | Software Certification and Licensing                              |
+| Garang Bul Kuer Bul      | Code of Ethics and Professional Conduct in Software Engineering   |
 
 ## Repository Management
 
 **Maintainer:** Bethlehem Eshetu Bishaw
 
 The repository maintainer is responsible for:
+
 - Creating and managing the GitHub repository.
 - Coordinating team contributions.
 - Reviewing and merging Pull Requests.
