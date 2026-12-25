@@ -12,6 +12,8 @@ It also helps employers trust the quality of a graduate's education and supports
 Using version control tools like Git branches and peer code reviews is a key part of everyday professional teamwork.
 By isolating new changes on feature branches, developers prevent errors from breaking the main project.
 
+Accreditation also helps students evaluate and choose high-quality software engineering programs.
+
 ## Example Git Commands
 
 Create and switch to a new feature branch:
